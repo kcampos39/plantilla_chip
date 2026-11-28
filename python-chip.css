@@ -1,0 +1,360 @@
+/* Laboratorio Python independiente. Sólo afecta a su sección. */
+.tm-section-python{background-image:linear-gradient(rgba(20,16,33,.87),rgba(20,16,33,.94)),url('chip.jpg');min-height:unset;padding:75px 5vw 90px;color:#fff;}
+.pychip-lab{max-width:1170px;margin:0 auto;background:rgba(0,0,0,.35);padding:32px;border-radius:15px;}
+.pychip-lab h2{font-size:30px;color:#fff;margin-bottom:18px;}
+.pychip-lab h3{font-size:21px;margin:22px 0 14px;color:#f8f5ff;}
+.pychip-lab h4{font-size:18px;margin:26px 0 9px;color:#f8f5ff;}
+.pychip-lab p{margin-bottom:18px;line-height:1.55;}
+.pychip-lab .pychip-subtitulo{color:#dfd6fa;}
+.pychip-idea{background:rgba(189,156,234,.11);border-left:3px solid #bd9cea;padding:13px 15px;margin:18px 0 22px;border-radius:5px;line-height:1.5;}
+.pychip-seleccion{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;}
+.pychip-lab-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px 18px;}
+.pychip-campo{min-width:0;}
+.pychip-campo label{display:block;font-size:15px;line-height:1.35;font-weight:600;color:#fff;margin-bottom:8px;}
+.pychip-campo select{width:100%;padding:12px 10px;border-radius:7px;color:#fff;background:#171326;border:1px solid #8375aa;font-size:15px;height:52px;}
+.pychip-campo select option{background:#171326;color:#fff;}
+.pychip-campo select:focus{outline:2px solid #c2a6fb;outline-offset:1px;}
+.pychip-numero{display:grid;grid-template-columns:42px minmax(0,1fr) 42px;align-items:stretch;border:1px solid #8375aa;border-radius:7px;overflow:hidden;background:#171326;}
+.pychip-numero:focus-within{outline:2px solid #c2a6fb;outline-offset:1px;}
+.pychip-numero input{min-width:0;width:100%;min-height:52px;border:0;outline:0;border-radius:0;background:transparent;color:#fff;font-size:16px;text-align:center;padding:9px 6px;margin:0;}
+.pychip-numero input::placeholder{color:#c5b8df;opacity:1;font-size:13px;}
+.pychip-numero input:focus::placeholder{color:transparent;}
+.pychip-numero input[aria-invalid="true"]{background:rgba(211,80,80,.15);}
+.pychip-numero .pychip-step{all:unset;display:flex;align-items:center;justify-content:center;font-size:23px;font-weight:700;cursor:pointer;background:rgba(189,156,234,.16);color:#f4e6ff;user-select:none;}
+.pychip-numero .pychip-step:hover{background:rgba(189,156,234,.36);}
+.pychip-numero .pychip-step:focus-visible{outline:2px solid #f5d2ff;outline-offset:-2px;}
+.pychip-numero .pychip-step:active{background:#8d6cbe;}
+.pychip-ayuda{font-size:13px;color:#d3c7ea;line-height:1.45;display:block;margin-top:7px;}
+.pychip-lab .pychip-ejecutar{margin:24px 0 10px;border:0;border-radius:7px;background:#bd9cea;color:#171026;padding:13px 22px;font-size:17px;font-weight:700;cursor:pointer;}
+.pychip-lab .pychip-ejecutar:hover{background:#d8bcff;}
+.pychip-lab .pychip-ejecutar:disabled{opacity:.65;cursor:wait;}
+.pychip-mensaje{padding:12px;color:#ffdfa3;border-radius:7px;background:rgba(0,0,0,.3);}
+.pychip-metricas{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:20px 0;}
+.pychip-metricas>div{padding:17px 12px;border-radius:9px;background:rgba(211,187,246,.11);border:1px solid rgba(211,187,246,.24);}
+.pychip-metricas small{display:block;color:#e0d1ee;margin-bottom:9px;font-size:13px;}
+.pychip-metricas strong{font-size:19px;line-height:1.3;overflow-wrap:anywhere;}
+.pychip-grafica{position:relative;height:340px;margin:16px 0 20px;}
+.pychip-grafica-escenarios{height:300px;}
+.pychip-interpretacion{background:rgba(86,207,197,.12);border-left:3px solid #56cfc5;border-radius:5px;padding:13px 15px;line-height:1.55;}
+.pychip-nota{font-size:14px;color:#e3dbe9;}
+@media(max-width:900px){.pychip-lab-grid{grid-template-columns:repeat(2,minmax(0,1fr));}.pychip-metricas{grid-template-columns:repeat(2,minmax(0,1fr));}}
+@media(max-width:650px){.pychip-seleccion,.pychip-lab-grid{grid-template-columns:1fr;}.pychip-lab{padding:20px 15px;}.pychip-grafica{height:290px;}.pychip-lab h2{font-size:25px;}}
+/* v3: modulos con formularios realmente diferenciados */
+.pychip-lab [hidden]{display:none !important}
+.pychip-lab .pychip-panel{margin-top:20px;padding-top:4px}
+.pychip-lab .pychip-panel-cabecera{border-left:3px solid #b99ce7;padding-left:15px;margin:16px 0 24px}
+.pychip-lab .pychip-panel-cabecera h3{margin:0 0 8px;font-size:23px}
+.pychip-lab .pychip-panel-cabecera p{margin:0;color:#d7ccef}
+.pychip-unidad{color:#ddd0f4;font-weight:500}
+.pychip-advertencia-local{padding:12px 15px;background:rgba(243,190,112,.08);border:1px solid rgba(243,190,112,.24);border-radius:8px;margin:24px 0 0}
+.pychip-lab .pychip-campo input:focus-visible{outline:0}
+.pychip-lab .pychip-metricas-3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.pychip-lab .pychip-grafica-corta{height:280px}
+.pychip-lab .pychip-grafica-mapa{height:405px;background:rgba(19,16,31,.58);border:1px solid rgba(187,155,224,.2);border-radius:9px;padding:8px}
+.pychip-lab .pychip-mensaje{white-space:pre-wrap}
+.pychip-lab .pychip-metricas strong{font-variant-numeric:tabular-nums}
+.pychip-lab .pychip-interpretacion{margin-top:15px}
+.pychip-lab select{max-width:100%}
+@media(max-width:750px){.pychip-lab .pychip-metricas-3{grid-template-columns:1fr 1fr}.pychip-lab .pychip-grafica-mapa{height:360px}}
+@media(max-width:530px){.pychip-lab .pychip-metricas-3{grid-template-columns:1fr}.pychip-lab .pychip-grafica-mapa{height:310px}}
+
+.pychip-lab .pychip-ejemplo{margin:24px 12px 10px 0;border:1px solid #a88cce;border-radius:7px;background:rgba(189,156,234,.12);color:#f2e9ff;padding:13px 15px;font-size:15px;cursor:pointer}.pychip-lab .pychip-ejemplo:hover{background:rgba(189,156,234,.3)}.pychip-lab .pychip-ejemplo:focus-visible{outline:2px solid #d8bcff}
+
+.pychip-lab .pychip-grafica-mapa canvas{display:block;width:100%!important;height:100%!important}
+
+/* v4: tres tecnicas distintas con formularios compactos */
+.pychip-lab{max-width:1180px}
+.pychip-lab .pychip-subtitulo{font-size:16px;margin-bottom:23px}
+.pychip-lab .pychip-seleccion{margin-bottom:14px}
+.pychip-panel .pychip-panel-cabecera{margin:15px 0 22px}
+.pychip-acciones{display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin-top:12px}
+.pychip-lab .pychip-acciones button{margin-bottom:10px}
+.pychip-campo textarea,.pychip-campo input[type=number],.pychip-campo input[type=file]{display:block;width:100%;background:#171326;color:#f9f5ff;border:1px solid #8375aa;border-radius:7px;font-size:15px;padding:12px;box-sizing:border-box}
+.pychip-campo textarea{min-height:180px;resize:vertical;font-family:ui-monospace,Consolas,monospace;line-height:1.6}
+.pychip-campo textarea::placeholder{color:#bcb1da}
+.pychip-campo input[type=number]{min-height:52px}
+.pychip-campo input[type=file]{min-height:52px}
+.pychip-campo textarea:focus,.pychip-campo input[type=number]:focus{outline:2px solid #c2a6fb}
+.pychip-campo input[aria-invalid=true],.pychip-campo textarea[aria-invalid=true]{border-color:#f1a4a4}
+.pychip-vista-imagen{margin:12px 0 14px;background:rgba(0,0,0,.3);border:1px solid rgba(205,180,242,.18);border-radius:10px;padding:12px;max-width:270px}
+.pychip-vista-imagen canvas{width:100%;height:auto;aspect-ratio:1;image-rendering:pixelated;background:#f4f1f8;display:block;border-radius:5px}
+.pychip-imagenes-resultados{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin:14px 0 24px}
+.pychip-imagenes-resultados>div{background:rgba(189,156,234,.08);border:1px solid rgba(189,156,234,.2);border-radius:9px;padding:16px;text-align:center;min-width:0}
+.pychip-imagenes-resultados h4{font-size:16px;margin:0 0 12px}
+.pychip-imagenes-resultados canvas{display:block;margin:auto;width:min(100%,320px);height:auto;aspect-ratio:1;image-rendering:pixelated;background:#f3f0f6;border-radius:5px}
+.pychip-img-campos{grid-template-columns:repeat(2,minmax(0,1fr))}
+@media(max-width:650px){.pychip-imagenes-resultados,.pychip-img-campos{grid-template-columns:1fr}.pychip-acciones{display:block}}
+/* Mejora de separacion con cabecera fija */
+.tm-section-python {padding-top:98px}
+
+
+/* v4.1: tabla didactica de Toxicidad y explicacion opcional */
+.pychip-tox-intro{margin:4px 0 17px}
+.pychip-tox-intro p{margin:0 0 8px}
+.pychip-tox-tabla{max-width:890px}
+.pychip-tox-cabecera,.pychip-tox-fila{display:grid;grid-template-columns:44px minmax(0,1fr) minmax(0,1fr) 44px;gap:12px;align-items:center}
+.pychip-tox-cabecera{padding:0 0 9px;color:#f3ebfc;font-size:14px;font-weight:600}
+.pychip-tox-fila{margin:0 0 10px}
+.pychip-tox-num{color:#d5c7ef;text-align:center;font-size:15px;font-variant-numeric:tabular-nums}
+.pychip-tox-fila input{min-width:0;width:100%;height:45px;border:1px solid #8375aa;border-radius:7px;padding:10px 12px;background:#171326;color:#fff;font-size:15px;text-align:left}
+.pychip-tox-fila input::placeholder{color:#c3b7da;opacity:1;font-size:13px}
+.pychip-tox-fila input:focus::placeholder{color:transparent}
+.pychip-tox-fila input:focus{outline:2px solid #c2a6fb;outline-offset:1px}
+.pychip-tox-fila input[aria-invalid="true"]{border-color:#f1a4a4;outline-color:#f1a4a4}
+.pychip-tox-quitar{height:42px;width:42px;border:1px solid rgba(201,176,228,.45);border-radius:7px;background:rgba(189,156,234,.10);color:#eee1ff;cursor:pointer;font-size:24px;line-height:1}
+.pychip-tox-quitar:hover:not(:disabled){background:rgba(189,156,234,.3)}
+.pychip-tox-quitar:disabled{opacity:.3;cursor:not-allowed}
+.pychip-tox-acciones{display:flex;gap:15px;align-items:center;flex-wrap:wrap}
+.pychip-tox-acciones .pychip-ejemplo{margin:10px 0 12px}
+.pychip-tox-guia{margin:14px 0 18px;background:rgba(189,156,234,.09);border:1px solid rgba(189,156,234,.2);padding:12px 15px;border-radius:8px;font-size:14px}
+.pychip-tox-guia summary{cursor:pointer;color:#efddff;font-weight:600}
+.pychip-tox-guia p{margin:12px 0 0;line-height:1.55}
+@media(max-width:600px){
+  .pychip-tox-cabecera,.pychip-tox-fila{grid-template-columns:24px minmax(0,1fr) minmax(0,1fr) 32px;gap:6px}
+  .pychip-tox-fila input{padding:7px;font-size:14px}
+  .pychip-tox-fila input::placeholder{font-size:11px}
+  .pychip-tox-cabecera{font-size:12px}
+  .pychip-tox-quitar{height:35px;width:32px}
+}
+
+/* v4.2: interpretación opcional mediante Gemini (los cálculos siguen en Python) */
+.pychip-gemini-panel{margin-top:27px;padding:20px;background:rgba(189,156,234,.085);border:1px solid rgba(189,156,234,.32);border-radius:10px}
+.pychip-gemini-panel h4{margin:0 0 10px;font-size:19px}
+.pychip-gemini-panel .pychip-ayuda{font-size:13px;line-height:1.5}
+.pychip-gemini-acciones{display:flex;align-items:flex-end;flex-wrap:wrap;gap:12px;margin:8px 0 15px}
+.pychip-lab .pychip-gemini-acciones .pychip-ejecutar{font-size:15px;margin:0;padding:12px 16px}
+.pychip-gemini-texto{white-space:pre-wrap;line-height:1.65;overflow-wrap:anywhere;background:rgba(32,45,52,.65);border-left:3px solid #56cfc5;padding:16px;margin:11px 0 13px;border-radius:5px;color:#f6f1fd;font-size:15px}
+@media(max-width:650px){.pychip-gemini-acciones{flex-direction:column;align-items:stretch}}
+
+/* Botón compartido por las tres herramientas: limpia la herramienta actual */
+.pychip-lab .pychip-limpiar-campos{
+  margin:24px 0 10px; border:1px solid #a88cce; border-radius:7px;
+  background:rgba(189,156,234,.10); color:#f8f2ff;
+  padding:13px 19px; font-size:16px; font-weight:600; cursor:pointer;
+}
+.pychip-lab .pychip-limpiar-campos:hover{background:rgba(189,156,234,.27)}
+.pychip-lab .pychip-limpiar-campos:focus-visible{outline:2px solid #e5c9ff;outline-offset:2px}
+
+/* Consentimiento opcional para enviar imágenes reducidas a Gemini. */
+.pychip-gemini-consentimiento{display:flex;align-items:flex-start;gap:11px;margin:8px 0 14px;padding:12px 13px;border:1px solid rgba(189,156,234,.4);border-radius:7px;background:rgba(120,100,150,.1);cursor:pointer}
+.pychip-gemini-consentimiento[hidden]{display:none!important}
+.pychip-gemini-consentimiento input{flex:0 0 auto;margin-top:4px;accent-color:#c5a6f2;width:17px;height:17px}
+.pychip-gemini-consentimiento span{display:block;line-height:1.4}
+.pychip-gemini-consentimiento small{display:block;font-size:12px;margin-top:3px;opacity:.87}
+
+
+/* ===============================================================
+   INTEGRACIÓN VISUAL - LABORATORIO Python / PLANTILLA ZIPPER
+   Ajuste exclusivamente estético, aislado en #laboratorio-python.
+   Reproduce la fotografía y los paneles de las secciones 10 y 11.
+   No altera cálculo, validación, llamadas REST o integración Gemini.
+   =============================================================== */
+
+/* Fotografía sin filtro azul opaco, como Gestión de estudios / Estadísticas */
+#laboratorio-python.tm-section-python {
+  background-image: url('funcionamiento.jpg');
+  background-color: #111;
+  background-position: center center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  min-height: 100vh;
+  padding: 100px 18px 85px;
+  color: #fff;
+}
+
+/* Contenedor negro semitransparente igual a los paneles de la plantilla */
+#laboratorio-python .pychip-lab {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 1150px;
+  margin: 0 auto;
+  padding: 38px 36px 42px;
+  border: 0;
+  border-radius: 0;
+  background: rgba(0, 0, 0, 0.70);
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+  box-shadow: none;
+  color: #fff;
+}
+
+/* Títulos amarillos y texto blanco como Estadísticas */
+#laboratorio-python .pychip-lab h2 {
+  margin: 0 0 12px;
+  color: #fdff73;
+  font-size: 1.8rem;
+  line-height: 1.3;
+  font-weight: 300;
+  text-align: center;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, .75);
+}
+#laboratorio-python .pychip-lab .pychip-subtitulo {
+  max-width: 800px;
+  margin: 0 auto 30px;
+  font-size: 15px;
+  line-height: 1.7;
+  text-align: center;
+  color: rgba(255,255,255,.88);
+}
+#laboratorio-python .pychip-lab h3,
+#laboratorio-python .pychip-lab h4 {
+  color: #fff1ab;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, .55);
+}
+#laboratorio-python .pychip-lab p,
+#laboratorio-python .pychip-lab label,
+#laboratorio-python .pychip-unidad {
+  color: #f4f4f4;
+}
+#laboratorio-python .pychip-lab .pychip-ayuda,
+#laboratorio-python .pychip-lab .pychip-nota,
+#laboratorio-python .pychip-lab .pychip-tox-num,
+#laboratorio-python .pychip-lab .pychip-tox-cabecera {
+  color: rgba(255,255,255,.81);
+}
+
+/* Título de subsección, sin barra violeta */
+#laboratorio-python .pychip-lab .pychip-panel-cabecera {
+  border-left: 3px solid #fff1ab;
+  padding-left: 14px;
+}
+#laboratorio-python .pychip-lab .pychip-panel-cabecera p {
+  color: rgba(255,255,255,.89);
+}
+
+/* Campos rectos y transparentes, como el formulario y tabla originales */
+#laboratorio-python .pychip-lab .pychip-campo select,
+#laboratorio-python .pychip-lab .pychip-campo textarea,
+#laboratorio-python .pychip-lab .pychip-campo input[type='number'],
+#laboratorio-python .pychip-lab .pychip-campo input[type='file'],
+#laboratorio-python .pychip-lab .pychip-tox-fila input {
+  background: rgba(0, 0, 0, .42);
+  color: #fff;
+  border: 1px solid rgba(255,255,255,.52);
+  border-radius: 0;
+  box-shadow: none;
+}
+#laboratorio-python .pychip-lab .pychip-campo select option {
+  background: #202020;
+  color: #fff;
+}
+#laboratorio-python .pychip-lab .pychip-numero {
+  background: rgba(0,0,0,.42);
+  border: 1px solid rgba(255,255,255,.52);
+  border-radius: 0;
+}
+#laboratorio-python .pychip-lab .pychip-numero input {
+  background: transparent;
+  color: #fff;
+}
+#laboratorio-python .pychip-lab .pychip-numero .pychip-step {
+  background: rgba(255,255,255,.09);
+  color: #fff;
+}
+#laboratorio-python .pychip-lab .pychip-numero .pychip-step:hover {
+  background: rgba(255,255,255,.22);
+}
+#laboratorio-python .pychip-lab input::placeholder,
+#laboratorio-python .pychip-lab textarea::placeholder {
+  color: rgba(255,255,255,.72);
+  opacity: 1;
+}
+#laboratorio-python .pychip-lab .pychip-campo select:focus,
+#laboratorio-python .pychip-lab .pychip-campo textarea:focus,
+#laboratorio-python .pychip-lab .pychip-campo input:focus,
+#laboratorio-python .pychip-lab .pychip-tox-fila input:focus,
+#laboratorio-python .pychip-lab .pychip-numero:focus-within {
+  outline: 2px solid #fdff73;
+  outline-offset: 1px;
+}
+#laboratorio-python .pychip-lab .pychip-numero input:focus { outline: none; }
+
+/* Botones: verde petróleo de la página y forma rectangular */
+#laboratorio-python .pychip-lab .pychip-ejecutar,
+#laboratorio-python .pychip-lab .pychip-gemini-acciones .pychip-ejecutar {
+  border: 1px solid #79b9c0;
+  border-radius: 0;
+  background: #276b78;
+  color: #fff;
+  box-shadow: none;
+  font-weight: 600;
+}
+#laboratorio-python .pychip-lab .pychip-ejecutar:hover,
+#laboratorio-python .pychip-lab .pychip-gemini-acciones .pychip-ejecutar:hover {
+  background: #347f89;
+  border-color: #b7d6db;
+}
+#laboratorio-python .pychip-lab .pychip-limpiar-campos,
+#laboratorio-python .pychip-lab .pychip-tox-quitar {
+  border: 1px solid rgba(255,255,255,.56);
+  border-radius: 0;
+  background: rgba(0,0,0,.30);
+  color: #fff;
+  box-shadow: none;
+}
+#laboratorio-python .pychip-lab .pychip-limpiar-campos:hover,
+#laboratorio-python .pychip-lab .pychip-tox-quitar:hover:not(:disabled) {
+  background: rgba(255,255,255,.18);
+}
+#laboratorio-python .pychip-lab button:focus-visible {
+  outline: 2px solid #fdff73;
+  outline-offset: 3px;
+}
+
+/* Resultados como las tarjetas translúcidas de Estadísticas */
+#laboratorio-python .pychip-lab .pychip-metricas > div,
+#laboratorio-python .pychip-lab .pychip-imagenes-resultados > div,
+#laboratorio-python .pychip-lab .pychip-vista-imagen,
+#laboratorio-python .pychip-lab .pychip-grafica-mapa {
+  background: rgba(255,255,255,.075);
+  border: 1px solid rgba(255,255,255,.22);
+  border-radius: 0;
+}
+#laboratorio-python .pychip-lab .pychip-metricas small {
+  color: #eee;
+}
+#laboratorio-python .pychip-lab .pychip-metricas strong {
+  color: #fff;
+}
+#laboratorio-python .pychip-lab .pychip-interpretacion {
+  background: rgba(0, 0, 0, .30);
+  border-left: 3px solid #6fb8b4;
+  border-radius: 0;
+  color: #fff;
+}
+#laboratorio-python .pychip-lab .pychip-mensaje {
+  background: rgba(0, 0, 0, .44);
+  border-radius: 0;
+}
+#laboratorio-python .pychip-lab .pychip-tox-guia,
+#laboratorio-python .pychip-lab .pychip-advertencia-local {
+  background: rgba(0,0,0,.26);
+  border: 1px solid rgba(255,255,255,.22);
+  border-radius: 0;
+}
+#laboratorio-python .pychip-lab .pychip-tox-guia summary {
+  color: #fff1ab;
+}
+
+/* Gemini: mismas tarjetas de la web, sin bloques azulados */
+#laboratorio-python .pychip-lab .pychip-gemini-panel,
+#laboratorio-python .pychip-lab .pychip-gemini-consentimiento {
+  background: rgba(0, 0, 0, .28);
+  border: 1px solid rgba(255,255,255,.25);
+  border-radius: 0;
+}
+#laboratorio-python .pychip-lab .pychip-gemini-texto {
+  background: rgba(0,0,0,.32);
+  color: #fff;
+  border-left: 3px solid #6fb8b4;
+  border-radius: 0;
+}
+#laboratorio-python .pychip-lab .pychip-gemini-consentimiento input {
+  accent-color: #287568;
+}
+
+@media (max-width: 650px) {
+  #laboratorio-python.tm-section-python {padding: 80px 10px 50px;}
+  #laboratorio-python .pychip-lab {padding: 26px 16px 30px;}
+  #laboratorio-python .pychip-lab h2 {font-size: 1.55rem;}
+}

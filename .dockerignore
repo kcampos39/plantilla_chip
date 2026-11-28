@@ -1,0 +1,14 @@
+# Mantener respaldo inicial, pero no copiar bases cambiadas localmente
+.venv/
+__pycache__/
+*.pyc
+.env
+.env.*
+*.db
+*.sqlite
+*.sqlite3
+!organos_chip_inicial.sqlite3
+.git/
+.DS_Store
+**/gemini_config.php
+**/matlab_config.local.php

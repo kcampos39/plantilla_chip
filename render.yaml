@@ -1,0 +1,19 @@
+services:
+  - type: web
+    name: organos-chip-python-gemini
+    runtime: docker
+    plan: free
+    healthCheckPath: /healthz.php
+    envVars:
+      - key: SITE_USER
+        value: docente
+      - key: SITE_PASSWORD
+        sync: false
+      - key: DB_DRIVER
+        value: sqlite
+      - key: DB_SQLITE_PATH
+        value: /tmp/organos_chip.sqlite
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: GEMINI_MODEL
+        value: gemini-3.5-flash-lite

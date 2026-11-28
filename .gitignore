@@ -1,0 +1,15 @@
+# Archivos generados / secretos: NO subir
+.venv/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+!*.env.example
+*.log
+*.sqlite
+*.db
+*.sqlite3
+!organos_chip_inicial.sqlite3
+**/gemini_config.php
+**/matlab_config.local.php
+.DS_Store

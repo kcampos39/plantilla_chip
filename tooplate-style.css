@@ -1,0 +1,618 @@
+/*
+Template 2084 Zipper
+
+http://www.tooplate.com/view/2084-zipper
+*/
+body {
+	font-family: 'Open Sans', Helvetica, Arial, sans-serif;
+	font-size: 18px;
+	font-weight: 300;
+	overflow-x: hidden;
+}
+
+button { cursor: pointer; }
+a, button { transition: all 0.3s ease; }
+a:hover,
+a:focus {
+	text-decoration: none;
+	outline: none;
+}
+
+.container-fluid { 
+	padding-left: 0; 
+	padding-right: 0;
+	overflow-x: hidden;
+}
+
+.tm-section {
+	background-position: center center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    min-height: 640px;
+}
+
+
+
+.tm-section-home {
+    background-image: url(chip.jpg);
+}
+
+.tm-section-about {
+    background-image: url(definicion.jpg);
+}
+
+.tm-section-services {
+    background-image: url(funcionamiento.jpg);
+}
+
+.tm-section-testimonials {
+    background-image: url(tipos.jpg);
+}
+
+.tm-section-contact {
+    background-image: url(video.jpg);
+}
+
+/* Nuevos fondos */
+
+.tm-section-aplicaciones {
+    background-image: url(aplicaciones.jpg);
+}
+
+.tm-section-ventajas {
+    background-image: url(ventajas.jpg);
+}
+
+.tm-section-biomedica {
+    background-image: url(biomedica.jpg);
+}
+
+.tm-section-futuro {
+    background-image: url(futuro.jpg);
+}
+
+.navbar-toggler {
+    background-color: rgba(0,0,0,0.3);
+    background-image: url(tm-navbar.png);
+    border-radius: 0;
+    border: none;
+    color: rgb(255,255,255);
+    display: block;
+    margin: 0 auto;     
+}
+
+button:focus { outline: none; }
+h1, h2, p {	color: white; }
+
+p { 
+	font-weight: 300;
+	line-height: 1.8;
+	margin-bottom: 35px;
+}
+
+.tm-section-title {
+	color: #fdff73;
+	font-size: 1.8rem;
+	margin-bottom: 40px;	
+}
+
+.tm-section-title-big { font-size: 2.2rem; }
+
+.tm-nav {
+	display: -ms-flexbox;
+	display: -webkit-flex;
+	display: flex;
+    -ms-flex-pack: center;
+        -webkit-justify-content: center;
+            justify-content: center;
+	position: fixed;
+    width: 100%;  
+    transition: all 0.3s ease;  
+    z-index: 1000;
+}
+
+.tm-nav.scroll {
+    background: rgba(0, 0, 0, 0.50);
+    padding: 0;
+}
+
+.tm-nav.scroll .navbar { padding: 0; }
+.nav-link, .nav-link:focus { color: white; }
+
+.nav-link:hover,
+.tm-nav ul li .current { color: #fff1ab; }
+
+.navbar-nav .nav-link {
+    padding-top: .9rem;
+    padding-bottom: .9rem;
+    padding-left: 2rem;
+    padding-right: 2rem;
+}
+
+.tm-hero {
+	display: -ms-flexbox;
+	display: -webkit-flex;
+	display: flex;
+	-ms-flex-align: center;
+	    -webkit-align-items: center;
+	        align-items: center;
+	-ms-flex-pack: center;
+	    -webkit-justify-content: center;
+	        justify-content: center;
+	text-align: center;
+	min-height: 640px; /*for IE 11 & 10*/
+}
+
+.tm-hero-title { font-size: 3rem; }
+.tm-hero-subtitle { 
+	font-size: 1.4rem; 
+	margin-bottom: 0;
+}
+
+.tm-hero-title,
+.tm-hero-subtitle {
+	text-shadow: 2px 2px 2px rgba(0, 0, 0, 0.8);
+}
+
+.tm-bg-black-translucent { background-color: rgba(0, 0, 0, 0.5); }
+
+.tm-content-box {
+	height: 100%;
+	min-height: 640px;
+	max-width: 480px;	
+	padding: 40px;	
+	display: -ms-flexbox;	
+	display: -webkit-flex;	
+	display: flex;   
+	-webkit-flex-direction: column;   
+	    -ms-flex-direction: column;   
+	        flex-direction: column; 
+    -ms-flex-pack: center;    
+        -webkit-justify-content: center;    
+            justify-content: center;
+}
+
+.tm-content-box-right {
+	margin-left: auto;
+	margin-right: 0;
+}
+
+.tm-page-content-width {
+	max-width: 1200px;
+	margin: 0 auto;
+	width: 100%;
+}
+
+.tm-flex-center {
+	display: -ms-flexbox;
+	display: -webkit-flex;
+	display: flex;
+    -ms-flex-direction: column;
+        -webkit-flex-direction: column;
+            flex-direction: column;
+    -ms-flex-pack: center;
+        -webkit-justify-content: center;
+            justify-content: center;
+}
+
+.tm-textbox-padding { padding: 50px; }
+.tm-text-black { color: black; }
+.tm-fa { 
+	color: white;
+	padding-bottom: 40px;
+    text-align: center;
+    width: 100%;
+}
+.tm-margin-b-0 { margin-bottom: 0; }
+
+.tm-section-testimonials { 
+	padding-top: 80px; 
+	padding-bottom: 80px;
+}
+
+.form-control {
+	background-color: rgba(0, 0, 0, 0.4);
+	color: white;
+	border-radius: 0;
+	font-size: 1.15rem;
+	padding: .9rem 1.25rem;
+}
+
+.form-control:focus {
+	background-color: rgba(0,0,0,0.6);
+	color: white;
+}
+
+.form-group { margin-bottom: 1.2rem; }
+
+.tm-submit-btn {
+	color: white;
+    background-color: rgba(0,0,0,0.3);
+    border: none;
+    padding: 1rem 2.1rem;
+    font-size: 1.3rem;
+    transition: all 0.3s ease;
+}
+
+.tm-submit-btn:hover,
+.tm-submit-btn:active {
+	background-color: rgba(0,0,0,0.5);
+}
+
+.tm-section-contact { position: relative; }
+
+.tm-copyright-div {
+	padding: 0.5rem 2.4rem 0.5rem 1.2rem;
+	position: absolute;
+    bottom: 0;
+    display: inline-block;
+}
+
+.tm-copyright-text { margin-bottom: 0; }
+
+@media screen and (max-width: 991px) {
+	.tm-3-col-textbox {
+		width: 50%;
+		margin-bottom: 30px;
+	}
+
+	.tm-copyright-div {	position: static; }
+}
+
+@media screen and (max-width: 767px) {
+	.tm-3-col-textbox {
+		float: none;
+		max-width: 480px;
+		margin-left: auto;
+		margin-right: auto;
+		width: 100%;
+	}
+
+	.tm-navbar { background-color: rgba(0,0,0,0.6); }
+	.navbar-nav .nav-item {	float: none; }
+	.navbar-nav .nav-item+.nav-item { margin-left: 0; }
+	.navbar { width: 100%; }
+
+	.navbar-toggleable-sm .navbar-nav {
+		margin-top: 0;
+		margin-bottom: 0;
+	}
+}
+
+@media screen and (max-height: 639px) {
+	.tm-section-home,
+	.tm-hero {
+		height: 100vh;
+		min-height: 100%;
+	}
+}
+
+
+/* Ajustes mínimos para mostrar las ocho secciones de Órganos en un chip.
+   Se conservan todas las reglas originales de Zipper anteriores. */
+/* Menú original con nueve enlaces en lugar de cinco. */
+.navbar-nav .nav-link { padding-left: .48rem; padding-right: .48rem; font-size: .80rem; }
+/* Permitir que los paneles de Zipper crezcan para contener los textos completos. */
+.tm-content-box { min-height: 640px; height: auto; max-width: 650px; }
+.tm-section { height: auto; }
+.tm-content-box-inner p { margin-bottom: 18px; }
+.tm-content-box-inner h3 { color: #fff1ab; font-size: 1.18rem; margin-bottom: 18px; }
+/* Cuatro tarjetas en el estilo de testimonios de Zipper. */
+#organs .tm-3-col-textbox h3 { color: #fff1ab; font-size: 1.25rem; margin-bottom: 16px; }
+#organs .tm-3-col-textbox { margin-bottom: 22px; }
+/* Única tabla añadida a un panel original. */
+.zipper-compare { color: white; font-size: .90rem; }
+.zipper-compare td, .zipper-compare th { padding: 9px; border-color: rgba(255,255,255,.35); }
+/* Video en el lugar del formulario original. */
+.zipper-video iframe { max-width: 100%; border: 0; }
+@media (max-width: 1000px) { .navbar-nav .nav-link { font-size: .71rem; padding-left: .24rem; padding-right: .24rem; } }
+@media (max-width: 767px) { .tm-content-box { padding: 28px; } .navbar-nav .nav-link { font-size: .95rem; padding: .65rem; } }
+
+
+/* ============================================================
+   Mejoras de contraste y legibilidad para los fondos fotográficos
+   ============================================================ */
+.tm-bg-black-translucent { background-color:rgba(0,0,0,.68); }
+.tm-content-box-inner p, .tm-content-box-inner h3,
+.tm-section-title, .tm-3-col-textbox p, .tm-3-col-textbox h3 {
+    text-shadow:0 1px 3px rgba(0,0,0,.75);
+}
+/* El panel de gestión tiene su propia opacidad para la tabla. */
+
+/* ============================================================
+   Sección 10 - Gestión de órganos (antes CSS interno de index)
+   ============================================================ */
+/* Sección 10: integrada con la estética Zipper; aislada de las demás secciones */
+#gestion-organos { padding: 100px 18px 85px; min-height: 100vh; }
+#gestion-organos .gestion-panel { width: min(100%, 1030px); margin: 0 auto; padding: 38px 34px 42px; }
+#gestion-organos .gestion-panel h2 { margin: 0 0 12px; }
+#gestion-organos .gestion-intro { text-align:center; color:rgba(255,255,255,.83); font-size:15px; margin:0 0 28px; }
+#gestion-organos .gestion-controles { display:flex; align-items:center; justify-content:center; gap:12px; flex-wrap:wrap; margin-bottom:16px; }
+#gestion-organos button { font:inherit; border:1px solid rgba(255,255,255,.5); border-radius:0; background:transparent; color:#fff; padding:10px 15px; cursor:pointer; font-size:13px; transition:background .2s,border-color .2s; }
+#gestion-organos button:hover { background:rgba(255,255,255,.17); border-color:#fff; }
+#gestion-organos input, #gestion-organos textarea { font:inherit; padding:10px 13px; border:1px solid rgba(255,255,255,.5); border-radius:0; background:rgba(0,0,0,.4); color:#fff; }
+#gestion-organos #gestion-buscar { width:300px; max-width:100%; }
+#gestion-organos input::placeholder, #gestion-organos textarea::placeholder { color:rgba(255,255,255,.7); opacity:1; }
+#gestion-organos input:focus, #gestion-organos textarea:focus { background:rgba(0,0,0,.6); color:#fff; border-color:#fff1ab; outline:none; }
+#gestion-organos .gestion-controles button#gestion-leer { background:#276b78; border-color:#64a9b2; color:#fff; }
+#gestion-organos .gestion-controles button#gestion-leer:hover { background:#338392; }
+#gestion-organos #gestion-mensaje { min-height:24px; text-align:center; margin:7px 0 13px; font-size:14px; }
+#gestion-organos #gestion-mensaje.error { color:#ffc6c6; }
+#gestion-organos #gestion-mensaje.ok { color:#b6f2c8; }
+#gestion-organos .gestion-tabla-wrap { width:100%; overflow-x:auto; color:white; }
+#gestion-organos .gestion-tabla { width:100%; border-collapse:collapse; table-layout:fixed; font-size:13px; background:transparent; color:#fff; }
+#gestion-organos .gestion-tabla th, #gestion-organos .gestion-tabla td { padding:14px 12px; border:0; border-bottom:1px solid rgba(255,255,255,.24); overflow-wrap:anywhere; text-align:left; vertical-align:middle; }
+#gestion-organos .gestion-tabla th { color:#fff; background:rgba(255,255,255,.12); font-weight:600; text-transform:uppercase; letter-spacing:.04em; font-size:12px; }
+#gestion-organos .gestion-tabla th:nth-child(1), #gestion-organos .gestion-tabla td:nth-child(1) { width:10%; text-align:center; }
+#gestion-organos .gestion-tabla th:nth-child(2), #gestion-organos .gestion-tabla td:nth-child(2) { width:19%; }
+#gestion-organos .gestion-tabla th:nth-child(3), #gestion-organos .gestion-tabla td:nth-child(3) { width:49%; }
+#gestion-organos .gestion-tabla th:nth-child(4), #gestion-organos .gestion-tabla td:nth-child(4) { width:22%; text-align:center; }
+#gestion-organos .gestion-tabla tbody tr { background:rgba(0,0,0,.07); }
+#gestion-organos .gestion-tabla tbody tr:nth-child(even) { background:rgba(255,255,255,.06); }
+#gestion-organos .gestion-tabla tbody tr:hover { background:rgba(255,255,255,.14); }
+#gestion-organos .gestion-acciones { display:flex; justify-content:center; gap:6px; flex-wrap:wrap; }
+#gestion-organos .gestion-acciones button { padding:7px 10px; font-size:12px; }
+#gestion-organos button.gestion-modificar { border-color:#d6b56a; background:#a47b2b; color:#fff; }
+#gestion-organos button.gestion-eliminar { border-color:#d78c7b; background:#a64d45; color:#fff; }
+#gestion-organos .gestion-editor { display:none; max-width:740px; margin:20px auto 28px; padding:24px; background:rgba(0,0,0,.23); border:1px solid rgba(255,255,255,.25); }
+#gestion-organos .gestion-editor.visible { display:block; }
+#gestion-organos .gestion-editor h3 { text-align:center; margin:0 0 18px; color:#fff; font-size:21px; }
+#gestion-organos .gestion-campo { margin:14px 0; }
+#gestion-organos .gestion-campo label { display:block; margin-bottom:7px; color:#fff; }
+#gestion-organos .gestion-campo input, #gestion-organos .gestion-campo textarea { display:block; width:100%; }
+#gestion-organos .gestion-campo textarea { min-height:100px; resize:vertical; }
+#gestion-organos .gestion-botones { display:flex; gap:10px; flex-wrap:wrap; }
+#gestion-organos button.gestion-guardar { background:rgba(255,255,255,.18); }
+#gestion-organos button.gestion-cancelar { background:transparent; }
+@media(max-width:650px) { #gestion-organos { padding:80px 10px 50px; } #gestion-organos .gestion-panel { padding:26px 15px; } #gestion-organos .gestion-tabla { min-width:660px; } #gestion-organos .gestion-tabla th, #gestion-organos .gestion-tabla td { padding:10px 8px; font-size:12px; } }
+#gestion-organos button.gestion-modificar:hover { background:#bf9238; }
+#gestion-organos button.gestion-eliminar:hover { background:#bf5a50; }
+#gestion-organos .gestion-panel { background-color:rgba(0,0,0,.72); }
+#gestion-organos .gestion-tabla td, #gestion-organos .gestion-tabla th { text-shadow:0 1px 2px rgba(0,0,0,.45); }
+
+/* Ajuste del menú para diez secciones en pantallas medianas */
+@media (min-width:768px) and (max-width:1199px) {
+  .navbar-nav .nav-link { font-size:.69rem; padding-left:.20rem; padding-right:.20rem; }
+}
+
+/* Fondos independientes para las secciones 9 y 10.
+   Se mantiene el nombre original tooplate-style.css. */
+#formulario.tm-section {
+    background-image: url('formulario-chip.png');
+    background-position: center center;
+    background-size: cover;
+}
+#gestion-organos.tm-section {
+    background-image: url('gestion-chip.png');
+    background-position: center center;
+    background-size: cover;
+}
+
+/* ============================================================
+   Ajuste final: opacidad uniforme en secciones 9 y 10
+   ============================================================ */
+#formulario .tm-bg-black-translucent,
+#gestion-organos .gestion-panel {
+    background-color: rgba(0, 0, 0, 0.72);
+}
+
+/* Botón Enviar: verde petróleo, en armonía con la paleta del sitio */
+#formulario .tm-submit-btn {
+    background-color: #287568;
+    color: #ffffff;
+    border: 1px solid #69b2a1;
+    border-radius: 0;
+    font-weight: 500;
+}
+#formulario .tm-submit-btn:hover,
+#formulario .tm-submit-btn:focus {
+    background-color: #348b7b;
+    border-color: #9bd7c8;
+}
+#formulario .tm-submit-btn:disabled {
+    opacity: .65;
+    cursor: wait;
+}
+
+/* Un solo tratamiento para todos los paneles de las secciones 1 a 10.
+   Sin backdrop-filter: evita que las fotografías queden oscurecidas dos veces. */
+.tm-section .tm-bg-black-translucent,
+#formulario .tm-bg-black-translucent,
+#gestion-organos .gestion-panel {
+    background-color: rgba(0, 0, 0, 0.60);
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+}
+
+/* Sección 9: panel del formulario alineado a la izquierda.
+   Sobrescribe la alineación derecha heredada de la plantilla. */
+#formulario .tm-content-box {
+    margin-left: 0;
+    margin-right: auto;
+}
+
+
+/* ============================================================
+   AJUSTE FINAL: paneles uniformemente más opacos (70 %)
+   y tarjetas de órganos con la misma altura.
+   ============================================================ */
+.tm-section .tm-bg-black-translucent,
+#formulario .tm-bg-black-translucent,
+#gestion-organos .gestion-panel {
+    background-color: rgba(0, 0, 0, 0.70);
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+}
+
+/* Alinear las cuatro tarjetas a la misma altura, incluso cuando
+   la descripción de una de ellas ocupa más líneas. */
+#organs .tm-3-col-container {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: stretch;
+}
+#organs .tm-3-col-textbox {
+    display: flex;
+    flex-direction: column;
+}
+#organs .tm-3-col-textbox-inner {
+    width: 100%;
+    flex: 1 1 auto;
+}
+
+/* ============================================================
+   OPACIDAD UNIFICADA: todos los paneles informativos y tarjetas
+   Una sola capa negra al 70%, sin filtros ni opacidad heredada.
+   ============================================================ */
+.tm-section .tm-bg-black-translucent,
+#organs .tm-3-col-textbox-inner,
+#formulario .tm-content-box,
+#gestion-organos .gestion-panel {
+    background: rgba(0, 0, 0, 0.70);
+    opacity: 1;
+    filter: none;
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+}
+/* Evitar una segunda capa en los contenedores exteriores. */
+#organs .tm-3-col-textbox,
+#organs .tm-3-col-container,
+#formulario .tm-page-content-width,
+#gestion-organos .tm-page-content-width {
+    background-color: transparent;
+}
+
+
+/* ============================================================
+   ESTUDIOS ORGANO | Secciones 9, 10 y 11 (v11)
+   Mantiene un único archivo CSS externo y los fondos de Zipper.
+   ============================================================ */
+/* Cabecera compacta para 12 enlaces (Inicio + secciones 1-11) */
+.tm-nav .navbar { width: 100%; max-width: 1370px; }
+.tm-nav .navbar-nav { display:flex; flex-wrap:wrap; justify-content:center; align-items:center; float:none; }
+.tm-nav .navbar-nav .nav-item { float:none; margin-left:0; }
+.tm-nav .navbar-nav .nav-link { padding:.70rem .36rem; font-size:.76rem; white-space:nowrap; }
+@media (min-width:768px) and (max-width:1140px) {
+  .tm-nav .navbar-nav .nav-link { padding:.55rem .20rem; font-size:.67rem; }
+}
+@media (max-width:767px) {
+  .tm-nav .navbar-nav { flex-direction:column; align-items:stretch; }
+  .tm-nav .navbar-nav .nav-link { padding:.60rem 1rem; font-size:.93rem; }
+}
+/* Sección 9: panel izquierdo, misma opacidad que las otras secciones */
+#formulario .tm-content-box { margin-left:0; margin-right:auto; }
+#formulario .tm-content-box, #gestion-organos .gestion-panel, #estadisticas .estadisticas-panel {
+  background:rgba(0,0,0,.70);
+  backdrop-filter:none;
+  -webkit-backdrop-filter:none;
+}
+#formulario .tm-content-box { max-width:650px; }
+#formulario .estudios-ayuda { font-size:15px; line-height:1.65; color:#f2f4f4; margin:0 0 24px; }
+#formulario .estudios-etiqueta { display:block; color:#fff; font-size:15px; margin-bottom:8px; }
+#formulario .form-control { width:100%; background-color:rgba(0,0,0,.53); color:#fff; border:1px solid rgba(255,255,255,.5); font-size:16px; border-radius:0; }
+#formulario .form-control::placeholder { color:rgba(255,255,255,.68); }
+#formulario .form-control:focus { border-color:#b7ece0; box-shadow:0 0 0 2px rgba(86,189,173,.20); background-color:rgba(0,0,0,.75); }
+#formulario select.form-control { height:auto; }
+#formulario input[type="date"] { color-scheme:dark; }
+#formulario .tm-submit-btn { background:#287568; color:#fff; border:1px solid #69b2a1; font-size:17px; padding:13px 24px; }
+#formulario .tm-submit-btn:hover { background:#348b7b; }
+#formulario .tm-submit-btn:disabled { opacity:.6; cursor:wait; }
+#formulario .estudios-mensaje { display:none; font-size:15px; line-height:1.5; margin:16px 0 0; font-weight:600; }
+#formulario .estudios-mensaje.visible { display:block; }
+#formulario .estudios-mensaje.ok { color:#b1f4ce; }
+#formulario .estudios-mensaje.error { color:#ffd0cf; }
+/* Sección 10: nueva tabla de cinco campos y acciones */
+#gestion-organos .gestion-panel { max-width:1170px; width:calc(100% - 28px); }
+#gestion-organos .gestion-tabla { table-layout:auto; min-width:790px; }
+#gestion-organos .gestion-tabla th, #gestion-organos .gestion-tabla td { width:auto !important; text-align:left !important; padding:12px 10px; }
+#gestion-organos .gestion-tabla th:first-child, #gestion-organos .gestion-tabla td:first-child { width:7% !important; text-align:center !important; }
+#gestion-organos .gestion-tabla th:nth-child(2), #gestion-organos .gestion-tabla td:nth-child(2) { width:24% !important; }
+#gestion-organos .gestion-tabla th:nth-child(3), #gestion-organos .gestion-tabla td:nth-child(3) { width:15% !important; }
+#gestion-organos .gestion-tabla th:nth-child(4), #gestion-organos .gestion-tabla td:nth-child(4) { width:24% !important; }
+#gestion-organos .gestion-tabla th:nth-child(5), #gestion-organos .gestion-tabla td:nth-child(5) { width:12% !important; }
+#gestion-organos .gestion-tabla th:nth-child(6), #gestion-organos .gestion-tabla td:nth-child(6) { width:18% !important; text-align:center !important; }
+#gestion-organos .gestion-tabla tr { color:#fff; }
+#gestion-organos .gestion-acciones button { white-space:nowrap; font-weight:600; }
+#gestion-organos .gestion-editor { max-width:880px; }
+#gestion-organos .gestion-campos-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); column-gap:18px; }
+#gestion-organos .gestion-campo select { display:block; width:100%; padding:10px 13px; border:1px solid rgba(255,255,255,.5); background:rgba(0,0,0,.6); color:#fff; border-radius:0; font:inherit; }
+#gestion-organos .gestion-campo input[type="date"] { color-scheme:dark; }
+#gestion-organos .gestion-id-nota { font-size:13px; color:#e2e2e2; margin:0 0 14px; line-height:1.55; }
+#gestion-organos button.gestion-guardar { background:#287568; border-color:#69b2a1; }
+#gestion-organos button.gestion-guardar:disabled { opacity:.6; cursor:wait; }
+#gestion-organos .gestion-tabla-wrap { scrollbar-color:#5d9f9b rgba(0,0,0,.3); }
+@media(max-width:650px) { #gestion-organos .gestion-campos-grid { grid-template-columns:1fr; } }
+/* Sección 11: gráficas sobre una foto de laboratorio existente */
+#estadisticas.tm-section { background-image:url('funcionamiento.jpg'); background-position:center center; padding:90px 16px 75px; }
+#estadisticas .estadisticas-panel { max-width:1150px; width:100%; margin:auto; padding:38px 36px 36px; }
+#estadisticas .tm-section-title { margin-bottom:15px; }
+#estadisticas .estadisticas-intro { text-align:center; font-size:15px; line-height:1.65; color:#f1f1f1; margin:0 auto 15px; max-width:690px; }
+#estadisticas .estadisticas-resumen { min-height:29px; text-align:center; color:#b8f2e4; font-size:15px; margin:0 0 25px; }
+#estadisticas .estadisticas-resumen.error { color:#ffd0cf; }
+#estadisticas .estadisticas-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:20px; }
+#estadisticas .estadistica-tarjeta { min-width:0; border:1px solid rgba(255,255,255,.20); background:rgba(255,255,255,.075); padding:21px 19px 18px; }
+#estadisticas .estadistica-tarjeta h3 { color:#fff1ab; font-size:19px; margin:0 0 7px; }
+#estadisticas .estadistica-tarjeta p { font-size:13px; line-height:1.5; margin:0 0 12px; color:#ededed; }
+#estadisticas .estadistica-ancha { grid-column:1/-1; }
+#estadisticas .estadistica-canvas { position:relative; width:100%; height:310px; }
+#estadisticas .estadistica-canvas-linea { height:290px; }
+#estadisticas .estadisticas-nota { text-align:center; font-size:13px; color:#f1f1f1; margin:20px 0 0; line-height:1.65; }
+#estadisticas .estadisticas-nota strong { color:#fff1ab; }
+@media(max-width:760px) {
+  #estadisticas { padding:75px 10px 45px; }
+  #estadisticas .estadisticas-panel { padding:26px 16px; }
+  #estadisticas .estadisticas-grid { grid-template-columns:1fr; }
+  #estadisticas .estadistica-ancha { grid-column:auto; }
+  #estadisticas .estadistica-canvas { height:270px; }
+  #estadisticas .estadistica-canvas-linea { height:275px; }
+}
+
+/* Sección 10: tabla plegable; no altera los demás paneles. */
+#gestion-organos [hidden] { display:none !important; }
+#gestion-organos #gestion-ocultar { background:rgba(255,255,255,.10); border-color:rgba(255,255,255,.5); }
+#gestion-organos #gestion-ocultar:hover { background:rgba(255,255,255,.2); }
+#gestion-organos #gestion-buscar:disabled { opacity:.55; cursor:not-allowed; }
+#gestion-organos #gestion-leer:disabled { opacity:.7; cursor:wait; }
+#gestion-organos .gestion-indicacion { color:rgba(255,255,255,.82); font-size:14px; text-align:center; margin:0; }
+
+/* Sección 11: vista individual de una gráfica, sin recrear los canvas. */
+#estadisticas [hidden] { display:none !important; }
+#estadisticas .tm-section-title { margin-bottom:28px; }
+#estadisticas .estadistica-cabecera { display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:10px; margin:0 0 10px; }
+#estadisticas .estadistica-cabecera h3 { margin:0; flex:1 1 180px; }
+#estadisticas .estadistica-boton { background:rgba(39,107,120,.78); border:1px solid #79b9c0; border-radius:0; padding:8px 12px; font:inherit; font-size:13px; line-height:1.4; color:#fff; cursor:pointer; }
+#estadisticas .estadistica-boton:hover { background:#347f89; }
+#estadisticas .estadistica-boton:focus-visible { outline:2px solid #fdff73; outline-offset:3px; }
+#estadisticas .estadistica-boton i { margin-right:6px; }
+#estadisticas .estadisticas-volver { margin:0 0 18px; }
+#estadisticas .estadisticas-grid.vista-individual { grid-template-columns:minmax(0,1fr); }
+#estadisticas .vista-individual .estadistica-tarjeta { grid-column:1/-1; }
+#estadisticas .vista-individual .estadistica-canvas { height:clamp(360px,65vh,650px); }
+@media(max-width:760px) {
+  #estadisticas .vista-individual .estadistica-canvas { height:clamp(320px,58vh,540px); }
+  #estadisticas .estadistica-cabecera h3 { flex-basis:100%; }
+}
+#estadisticas .estadisticas-volver, #estadisticas .estadisticas-grid { scroll-margin-top:80px; }
+
+/* Categorías: desplegable completo, con opción de introducir una nueva. */
+#formulario .categoria-otra[hidden], #gestion-organos .categoria-otra[hidden] { display:none !important; }
+#formulario .categoria-otra, #gestion-organos .categoria-otra { margin-top:12px; }
+#formulario select.form-control, #gestion-organos .gestion-campo select { color-scheme:dark; }
+#formulario select.form-control option, #gestion-organos .gestion-campo select option { background:#1e2b30; color:#fff; }
+/* Cuatro tarjetas en una cuadrícula de 2 x 2; la vista ampliada conserva su altura. */
+#estadisticas .estadistica-canvas-linea { height:310px; }
+@media(max-width:760px) { #estadisticas .estadistica-canvas-linea { height:270px; } }
+#estadisticas .vista-individual .estadistica-canvas-linea { height:clamp(360px,65vh,650px); }
+@media(max-width:760px) { #estadisticas .vista-individual .estadistica-canvas-linea { height:clamp(320px,58vh,540px); } }
+
+/* Fechas de inicio y finalización: controles y tabla de siete columnas. */
+#formulario .fecha-fin-ayuda, #gestion-organos .fecha-fin-ayuda { display:block; margin-top:7px; color:#e5e5e5; font-size:13px; line-height:1.5; }
+#formulario input[type="date"]:disabled, #gestion-organos input[type="date"]:disabled { opacity:.55; cursor:not-allowed; background:rgba(0,0,0,.3); }
+#gestion-organos .gestion-tabla { min-width:940px; }
+#gestion-organos .gestion-tabla th:first-child, #gestion-organos .gestion-tabla td:first-child { width:6% !important; }
+#gestion-organos .gestion-tabla th:nth-child(2), #gestion-organos .gestion-tabla td:nth-child(2) { width:18% !important; }
+#gestion-organos .gestion-tabla th:nth-child(3), #gestion-organos .gestion-tabla td:nth-child(3), #gestion-organos .gestion-tabla th:nth-child(4), #gestion-organos .gestion-tabla td:nth-child(4) { width:14% !important; white-space:nowrap; }
+#gestion-organos .gestion-tabla th:nth-child(5), #gestion-organos .gestion-tabla td:nth-child(5) { width:18% !important; }
+#gestion-organos .gestion-tabla th:nth-child(6), #gestion-organos .gestion-tabla td:nth-child(6) { width:12% !important; text-align:left !important; }
+#gestion-organos .gestion-tabla th:nth-child(7), #gestion-organos .gestion-tabla td:nth-child(7) { width:18% !important; text-align:center !important; }
+#estadisticas #duracion-vacia { text-align:center; margin:10px 0 0; }
